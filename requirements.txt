@@ -1,0 +1,10 @@
+numpy==2.4.1
+scipy==1.17.0
+pandas==2.3.3
+scikit-learn==1.8.0
+xgboost==3.3.0
+networkx==3.6.1
+matplotlib==3.10.8
+seaborn==0.13.2
+fastnanoid==0.4.3
+jupyterlab==4.5.2
